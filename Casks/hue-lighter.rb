@@ -1,8 +1,8 @@
 # Template for Casks/hue-lighter.rb in the yveskaufmann/homebrew-tap repository.
 # The version and sha256 placeholders are filled in by .github/workflows/release.yaml.
 cask "hue-lighter" do
-  version "1.1.1"
-  sha256 "6f599c9eae3f740c550fe1d075a2f4625e11b7e218a67d769c033b92876c9f42"
+  version "1.2.0"
+  sha256 "b1aadb82df6697f1f8f8310353606b04de3314d3b32f05d246a522ad11dc827b"
 
   url "https://github.com/yveskaufmann/hue-lighter/releases/download/v#{version}/hue-lighter_#{version}_macos_universal.zip"
   name "Hue Lighter"
